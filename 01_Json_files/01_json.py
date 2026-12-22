@@ -68,6 +68,3 @@ import json # module/library
 
 # with open('student.json', 'w') as f: 
 #     json.dump(content, f, indent=4) 
-
-
-# Q update Bob's marks to 80 
