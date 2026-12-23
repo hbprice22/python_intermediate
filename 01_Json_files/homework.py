@@ -2,14 +2,14 @@ import json
 
 # Q1. Update Bob's marks to 80
 
-with open('01_Json_files/student.json', 'r') as f:
+with open('student.json', 'r') as f:
     content = json.load(f)
 
 for student in content:
     if student["name"] == "Bob":
         student["marks"] = 80
 
-with open('01_Json_files/student.json', 'w') as f:
+with open('student.json', 'w') as f:
     json.dump(content, f, indent=4)
 
 print(content)
@@ -135,14 +135,13 @@ def mark_as_read():
     for book in content:
         if book["title"].lower() == title.lower():
             book["read"] = True
-
-            with open('01_Json_files/books.json', 'w') as f:
-                json.dump(content, f, indent=4)
-
             print("Book marked as read")
-            return
+            break
+    else:
+        print("Book not found")
 
-    print("Book not found")
+    with open('01_Json_files/books.json', 'w') as f:
+        json.dump(content, f, indent=4)
 
 
 # 5. Bonus: Delete a book
@@ -156,14 +155,13 @@ def delete_book():
     for book in content:
         if book["title"].lower() == title.lower():
             content.remove(book)
-
-            with open('01_Json_files/books.json', 'w') as f:
-                json.dump(content, f, indent=4)
-
             print("Book deleted")
-            return
+            break 
+    else:
+        print("Book not found")
 
-    print("Book not found")
+    with open('01_Json_files/books.json', 'w') as f:
+        json.dump(content, f, indent=4)
 
 
 # Test your functions
