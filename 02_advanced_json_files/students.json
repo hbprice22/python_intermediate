@@ -7,20 +7,14 @@
             "country": "India"
         },
         "subjects": [
-            {"name": "Python", "marks": 90},
-            {"name": "SQL", "marks": 85}
-        ]
-    },
-    {
-        "name": "Bob",
-        "age": 22,
-        "address": {
-            "city": "Mumbai",
-            "country": "India"
-        },
-        "subjects": [
-            {"name": "Python", "marks": 75},
-            {"name": "SQL", "marks": 80}
+            {
+                "name": "Python",
+                "marks": 90
+            },
+            {
+                "name": "SQL",
+                "marks": 85
+            }
         ]
     }
 ]
