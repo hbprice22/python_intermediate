@@ -1,0 +1,12 @@
+[
+    {
+        "id": 1,
+        "title": "Finish Python homework",
+        "completed": false
+    },
+    {
+        "id": 2,
+        "title": "Practice SQL",
+        "completed": true
+    }
+]
