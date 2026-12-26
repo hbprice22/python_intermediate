@@ -2,11 +2,16 @@
     {
         "id": 1,
         "title": "Finish Python homework",
-        "completed": false
+        "completed": true
     },
     {
         "id": 2,
         "title": "Practice SQL",
         "completed": true
+    },
+    {
+        "id": 4,
+        "title": "Prepare dinner",
+        "completed": false
     }
 ]
