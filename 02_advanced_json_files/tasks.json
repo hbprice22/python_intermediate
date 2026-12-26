@@ -8,10 +8,5 @@
         "id": 2,
         "title": "Practice SQL",
         "completed": true
-    },
-    {
-        "id": 4,
-        "title": "Prepare dinner",
-        "completed": false
     }
 ]
