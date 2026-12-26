@@ -1,12 +1,12 @@
 [
     {
         "id": 1,
-        "title": "Finish Python homework",
+        "title": "Do python",
         "completed": true
     },
     {
         "id": 2,
-        "title": "Practice SQL",
-        "completed": true
+        "title": "drink water",
+        "completed": false
     }
 ]
